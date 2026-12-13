@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shelfradar-tools"
+version = "0.1.0"
+description = "Merge many Excel/CSV files into one .xlsx, 100% offline. Browser version: getshelfradar.com/merge-excel/"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+dependencies = ["openpyxl>=3.0"]
+keywords = ["excel", "csv", "merge", "xlsx", "spreadsheet", "shopify", "offline"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Environment :: Console",
+  "Topic :: Office/Business :: Financial :: Spreadsheet",
+]
+
+[project.urls]
+"Browser version (no install)" = "https://getshelfradar.com/merge-excel/"
+"PDF to Excel (browser)" = "https://getshelfradar.com/pdf-to-excel/"
+Source = "https://github.com/IvoryRSYC/shelfradar-tools"
+Issues = "https://github.com/IvoryRSYC/shelfradar-tools/issues"
+
+[project.scripts]
+shelfradar-merge = "shelfradar_tools.merge_excel:main"
+
+[tool.setuptools]
+packages = ["shelfradar_tools"]
